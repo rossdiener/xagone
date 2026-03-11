@@ -1,0 +1,14 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment folders
+.venv/
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
